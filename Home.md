@@ -1,6 +1,7 @@
 Welcome to the jgq12138.github.io wiki!
 
-## Hexo是一个基于Node.js的静态博客框架，用于快速搭建个人博客。以下是一些常见的Hexo命令参数
+# Hexo是一个基于Node.js的静态博客框架，用于快速搭建个人博客。
+以下是一些常见的Hexo命令参数
 
 - hexo init [folder]：初始化一个新的Hexo博客，[folder]为可选参数，指定博客的文件夹名称。
 - hexo new [title]：创建一篇新的文章，[title]为文章的标题。
